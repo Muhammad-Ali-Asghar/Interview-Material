@@ -1,6 +1,6 @@
 type: Structure_Note
 tags: [oop, index, object-oriented-programming, interview-prep]
-links: ["[[20260316_OOP_First_Principles]]", "[[20260525_OOP_Abstraction_In_Depth]]", "[[20260525_OOP_Encapsulation_In_Depth]]", "[[20260525_OOP_Inheritance_In_Depth]]", "[[20260525_OOP_Polymorphism_In_Depth]]", "[[20260525_OOP_Abstraction_vs_Inheritance]]", "[[Index_Interview_Prep]]"]
+links: ["[[20260316_OOP_First_Principles]]", "[[20260525_OOP_Abstraction_In_Depth]]", "[[20260525_OOP_Encapsulation_In_Depth]]", "[[20260525_OOP_Inheritance_In_Depth]]", "[[20260525_OOP_Polymorphism_In_Depth]]", "[[20260525_OOP_Abstraction_vs_Inheritance]]", "[[20260525_OOP_Abstraction_vs_Encapsulation]]", "[[Index_Interview_Prep]]"]
 
 # Index — Object-Oriented Programming
 
@@ -17,7 +17,8 @@ links: ["[[20260316_OOP_First_Principles]]", "[[20260525_OOP_Abstraction_In_Dept
 
 ## Comparisons & Deep Dives
 
-- [[20260525_OOP_Abstraction_vs_Inheritance]] — The exact mechanical difference between the two most confused OOP concepts.
+- [[20260525_OOP_Abstraction_vs_Encapsulation]] — The #1 confusion in OOP: abstraction hides implementation complexity, encapsulation hides internal data.
+- [[20260525_OOP_Abstraction_vs_Inheritance]] — The exact mechanical difference between contract-based decoupling and hierarchy-based code reuse.
 
 ## Cheatsheets & Overviews
 
