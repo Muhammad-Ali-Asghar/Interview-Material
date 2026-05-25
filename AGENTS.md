@@ -45,6 +45,7 @@ links: ["[[Related_File_1]]", "[[Related_File_2]]", "[[Index_Topic]]"]
 4. **Write content** matching the established style (expert perspective, atomic, first-principles).
 5. **Create/update the Index_ file** (`Index_Topic.md`) — list new note as an entry point.
 6. **Commit**: `git add -A && git commit -m "Add <Topic> interview note"`.
+7. **Save in Memory** save the new topic in memory keep the file in the current directory add a new index in the memory file
 
 ## Cross-Referencing (Wikilinks)
 
